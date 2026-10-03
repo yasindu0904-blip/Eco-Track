@@ -4,10 +4,10 @@
   "private": true,
   "main": "index.ts",
   "scripts": {
-    "start": "expo start --dev-client",
+    "start": "node init && expo start --dev-client",
     "test": "vitest run",
-    "start:map": "node scripts/startMapPreview.cjs",
-    "start:go": "expo start",
+    "start:map": "node init && node scripts/startMapPreview.cjs",
+    "start:go": "node init && expo start",
     "android": "expo run:android --device",
     "typecheck": "tsc --noEmit",
     "doctor": "npx expo-doctor",
